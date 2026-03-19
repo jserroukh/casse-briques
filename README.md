@@ -1,33 +1,32 @@
-## Build instructions
+# Casse-Briques
 
-This project is based on JavaFX. 
-The sources are organized to be built using Gradle within Visual Studio Code.
+Jeu Casse-Briques en Java avec moteur physique basé sur les calculs vectoriels.
 
-This is derived from, non-modular sample:
-https://github.com/openjfx/samples/tree/master
+## Description
 
-Download [JDK 17 or later](http://jdk.java.net/) for your operating system. Make sure `JAVA_HOME` is properly set to the JDK installation directory.
+Implémentation d'un jeu Casse-Briques classique avec une gestion précise des collisions et une physique de balle réaliste. Le projet met l'accent sur les calculs vectoriels pour simuler les rebonds et interactions entre la balle, les briques et la raquette.
 
-### Gradle
+## Fonctionnalités
 
-For the first time only:
+- Gestion des collisions précise
+- Calculs vectoriels pour la physique de la balle
+- Interface graphique JavaFX
+- Système de niveaux et score
 
-- Make sure you have installed following extensions in your Visual Studio Code:
-  - [Extension Pack for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
-  - [Gradle for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-gradle)
+## Technologies
 
-To run the JavaFX application, you can open the `Gradle Projects` explorer, expand `hellofx` > `Tasks` > `application` and run the Gradle task: `run`
+- Java
+- JavaFX
+- Gradle
 
-![Run](./run.png)
+## Lancement
+```bash
+cd IDE/VSCode/Non-Modular/Gradle/hellofx
+./gradlew run
+```
 
-Or alternatively run from terminal:
+Nécessite JDK 17 ou supérieur.
 
-On Linux or Mac run:
+## Auteur
 
-    cd IDE/VSCode/Non-Modular/Gradle/hellofx
-    ./gradlew run
-
-On Windows run:
-
-    cd IDE\VSCode\Non-Modular\Gradle\hellofx
-    .\gradlew.bat run
+SERROUKH Jabir — Université Paris Cité
