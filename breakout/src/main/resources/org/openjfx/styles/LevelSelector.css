@@ -1,0 +1,32 @@
+.level-selector-pane {
+    -fx-background-color: rgba(255, 255, 255, 0.9); /* Semi-transparent white background */
+    -fx-border-color: #000000; /* Black border */
+    -fx-border-width: 2px;
+    -fx-border-radius: 10px;
+    -fx-padding: 20px;
+}
+
+.level-selector-pane__heading {
+    -fx-font-size: 24px;
+    -fx-text-fill: #000000; /* Black text */
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 20px 0; /* Bottom padding */
+}
+
+.button {
+    -fx-background-color: #000000; /* Black background */
+    -fx-text-fill: #FFFFFF; /* White text */
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding: 10px 20px;
+}
+
+.button:hover {
+    -fx-background-color: #333333; /* Darker black on hover */
+}
+
+.button:pressed {
+    -fx-background-color: #666666; /* Gray when pressed */
+}

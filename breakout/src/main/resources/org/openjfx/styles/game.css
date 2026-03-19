@@ -1,0 +1,27 @@
+.root-pane {
+  -fx-background-color: coral;
+}
+
+.level-selector-pane {
+  -fx-background-color: black;
+  -fx-border-color: white;
+  -fx-border-width: 4px;
+}
+
+.level-selector-pane__heading {
+  -fx-font-size: 24px;
+  -fx-padding: 0 0 20px 0;
+  -fx-text-fill: white;
+}
+
+.button {
+  -fx-background-color: black;
+  -fx-border-color: white;
+  -fx-border-radius: 8px;
+  -fx-border-width: 2px;
+  -fx-text-fill: white;
+}
+.button:hover {
+  -fx-background-color: gold;
+  -fx-text-fill: black;
+}
